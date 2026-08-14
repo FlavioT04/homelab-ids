@@ -1,0 +1,8 @@
+# venv
+/venv
+
+# system
+.DS_store
+
+# jupyter notebook
+.ipynb_checkpoints
